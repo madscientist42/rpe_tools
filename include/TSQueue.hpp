@@ -3,6 +3,7 @@
 #include <thread>
 #include <condition_variable>
 #include <queue>
+#include <stdexcept>
 
 // Implement a fairly proper threadsafe queue...
 template <typename T> class TSQueue {
